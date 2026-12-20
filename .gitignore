@@ -1,17 +1,42 @@
-# Ignore environment files
-.env
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# Ignore compiled Python files
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Logs & Databases
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.sqlite
+*.db
+
+# Dependencies & Build Outputs
+node_modules/
+vendor/
+venv/
+.venv/
 __pycache__/
 *.py[cod]
-
-# Ignore virtual environments
-venv/
-env/
-
-# Ignore system files
-.DS_Store
-Thumbs.db
-
-# Ignore uploads or secrets (if applicable)
-encrypted_files/
+dist/
+build/
+target/
+out/
+coverage/
